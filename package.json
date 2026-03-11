@@ -1,11 +1,15 @@
 {
-	"name": "n8n-nodes-<...>",
-	"version": "0.1.0",
-	"description": "",
+	"name": "n8n-nodes-grpc-consumer",
+	"version": "0.0.1",
+	"description": "n8n community node to consume gRPC services with automatic discovery via Server Reflection",
 	"license": "MIT",
 	"homepage": "",
 	"keywords": [
-		"n8n-community-node-package"
+		"n8n-community-node-package",
+		"grpc",
+		"protobuf",
+		"rpc",
+		"microservice"
 	],
 	"author": {
 		"name": "",
@@ -13,7 +17,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/<...>/n8n-nodes-<...>.git"
+		"url": "https://github.com/<...>/n8n-nodes-grpc-consumer.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
@@ -30,14 +34,15 @@
 	"n8n": {
 		"n8nNodesApiVersion": 1,
 		"strict": true,
-		"credentials": [
-			"dist/credentials/GithubIssuesApi.credentials.js",
-			"dist/credentials/GithubIssuesOAuth2Api.credentials.js"
-		],
+		"credentials": [],
 		"nodes": [
-			"dist/nodes/GithubIssues/GithubIssues.node.js",
-			"dist/nodes/Example/Example.node.js"
+			"dist/nodes/GrpcConsumer/GrpcConsumer.node.js"
 		]
+	},
+	"dependencies": {
+		"@grpc/grpc-js": "^1.14.3",
+		"@grpc/proto-loader": "^0.8.0",
+		"protobufjs": "^8.0.0"
 	},
 	"devDependencies": {
 		"@n8n/node-cli": "*",

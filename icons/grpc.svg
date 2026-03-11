@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 108" fill="none">
+  <path d="M34.425 96.785L22.32 59.04h8.16l8.76 29.52 9.72-29.52h6.72l9.72 29.52 8.76-29.52h8.16L70.2 96.785h-7.56l-10.08-29.52-10.08 29.52h-8.055z" fill="#244C5A"/>
+  <rect x="2" y="2" width="252" height="104" rx="12" stroke="#244C5A" stroke-width="3"/>
+  <text x="128" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="48" fill="#244C5A">gRPC</text>
+</svg>

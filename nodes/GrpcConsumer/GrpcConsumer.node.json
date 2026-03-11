@@ -1,0 +1,14 @@
+{
+	"node": "n8n-nodes-grpc-consumer.grpcConsumer",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development", "Miscellaneous"],
+	"resources": {
+		"primaryDocumentation": [
+			{
+				"url": "https://grpc.io/docs/what-is-grpc/introduction/"
+			}
+		]
+	},
+	"alias": ["grpc", "protobuf", "rpc", "microservice", "api"]
+}
