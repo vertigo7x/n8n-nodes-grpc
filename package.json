@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-grpc-consumer",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"description": "n8n community node to consume gRPC services with automatic discovery via Server Reflection",
 	"license": "MIT",
 	"homepage": "https://github.com/vertigo7x/n8n-nodes-grpc-consumer",
