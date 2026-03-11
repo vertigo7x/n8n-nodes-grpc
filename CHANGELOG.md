@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.3 (2026-03-11)
+
+### Fixes
+
+- Fix repository URL in package.json to match actual GitHub repo (provenance validation)
+- Remove prepublishOnly hook that blocked npm publish in CI
+- Add build step to CI publish job
+
 ## 0.0.2 (2026-03-11)
 
 ### Fixes

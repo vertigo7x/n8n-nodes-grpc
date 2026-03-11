@@ -1,9 +1,9 @@
 {
 	"name": "n8n-nodes-grpc-consumer",
-	"version": "0.0.2",
+	"version": "0.0.3",
 	"description": "n8n community node to consume gRPC services with automatic discovery via Server Reflection",
 	"license": "MIT",
-	"homepage": "https://github.com/vertigo7x/n8n-nodes-grpc-consumer",
+	"homepage": "https://github.com/vertigo7x/n8n-nodes-grpc",
 	"keywords": [
 		"n8n-community-node-package",
 		"grpc",
@@ -17,7 +17,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/vertigo7x/n8n-nodes-grpc-consumer.git"
+		"url": "https://github.com/vertigo7x/n8n-nodes-grpc.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
