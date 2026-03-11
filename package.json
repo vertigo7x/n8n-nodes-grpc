@@ -3,7 +3,7 @@
 	"version": "0.0.1",
 	"description": "n8n community node to consume gRPC services with automatic discovery via Server Reflection",
 	"license": "MIT",
-	"homepage": "",
+	"homepage": "https://github.com/vertigo7x/n8n-nodes-grpc-consumer",
 	"keywords": [
 		"n8n-community-node-package",
 		"grpc",
@@ -12,12 +12,12 @@
 		"microservice"
 	],
 	"author": {
-		"name": "",
-		"email": ""
+		"name": "Suso Mendoza",
+		"email": "vertigo7x@gmail.com"
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/<...>/n8n-nodes-grpc-consumer.git"
+		"url": "https://github.com/vertigo7x/n8n-nodes-grpc-consumer.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
@@ -33,7 +33,7 @@
 	],
 	"n8n": {
 		"n8nNodesApiVersion": 1,
-		"strict": true,
+		"strict": false,
 		"credentials": [],
 		"nodes": [
 			"dist/nodes/GrpcConsumer/GrpcConsumer.node.js"
